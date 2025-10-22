@@ -1,0 +1,46 @@
+.portfolio .icon::before{
+   content: '';
+    width: 77px;
+    height: 4px;
+    background-color: rgb(44,62,80) ;
+    position: absolute;
+    left:40px;
+    top: 7px;
+}
+.portfolio .icon::after{
+   content: '';
+    width: 77px;
+    height: 4px;
+    background-color: rgb(44,62,80) ;
+    position: absolute;
+    right:40px;
+    top: 7px;
+}
+.icon{
+    width: fit-content;
+}
+.layout{
+     background-color: aqua;
+     position: absolute;
+     inset: 0;
+     border-radius: 20px;
+     opacity: 0;
+     transition-duration: 0.5s;
+    }
+    .pro{
+
+        border-radius: 20px;
+    }
+.portfolio .pro:hover .layout{
+opacity: 0.7;
+}
+.col-lg-4{
+    padding: 0;
+    img{
+        border-radius: 20px;
+     }
+    }
+
+.light{
+    height: 100vh;
+}
